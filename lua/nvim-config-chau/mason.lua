@@ -43,6 +43,7 @@ require('mason-lspconfig').setup {
         'efm',
         'lua_ls',
         'rust_analyzer',
+        'slint-lsp',
         'tinymist',
     }
 }
